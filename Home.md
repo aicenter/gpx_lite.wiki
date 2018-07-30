@@ -1,11 +1,16 @@
 ### Examples of usage
+
+
 ```python
 import gpx_parser as parser
 
 with open('file_name', 'r') as gpx_file:
-    gpx = parser.parse(gpx_file)
+    gpx = parser.iterparse(gpx_file)
+    #gpx = parser.parse(gpx_file)  # a bit faster than iterparse, but can't handle large files
 print("{} tracks loaded".format(len(gpx)))
-
+```
+Iterate over tracks, segments, and points.
+```python
 for track in gpx:
    print(track)
     for segment in track:
@@ -15,27 +20,23 @@ for track in gpx:
 ```
 ##### GPX
   
-```
-gpx.tracks                   # list of tracks
-gpx.version                  # str or None
-gpx.creator                  # str or None
-gpx.points                   # list of all points from all tracks
+```python
+#Attributes:
+gpx.tracks             
+gpx.version                 
+gpx.creator                  
 
-len(gpx))                    # number of tracks in gpx
-gpx.get_points_no()          # total number of points in all segments of all tracks
-gpx[0]                       # 0th track, same as gpx.tracks[0]
+# list methods, shortcuts for gpx.tracks
+len(gpx))                    # = len(gpx.tracks)
+gpx[0]                       # = gpx.tracks[0]
 gpx[1:3]                     # = gpx.tracks[1:3]
 gpx.contains(track)          # = gpx.tracks.contains(track)
 gpx.append(track)            # = gpx.tracks.append(track)
 gpx.extend(tracks)           # = gpx.tracks.extend(tracks)
 gpx.remove(track)            # = gpx.tracks.remove(tracks)
-gpx.clone()                  #  returns deepcoopy of the object   
 
-gpx.to_xml()                 # str, point with xml tags
-gpx.length_2d()              # total 2d  distance of the track
-gpx.get_bounds()             # min and max latitude and logitude
-gpx.get_time_bounds()        # start and end time
-gpx.walk()                   # generator, yields (point, track_num, segment_num, point_num)
+gpx.clone()                  # deepcopy of the object
+gpx.to_xml()                 # gpx as xml string
 
 ```
 ##### GPXTrack
