@@ -1,6 +1,5 @@
 ### Examples of usage
 
-
 ```python
 import gpx_parser as parser
 
@@ -40,67 +39,54 @@ gpx.to_xml()                 # gpx as xml string
 
 ```
 ##### GPXTrack
- ```
- track.name                 # str or None
- track.number               # int or None
+ ```python
+#Attributes:
+ track.name                 
+ track.number               
  track.segments             # list of all segments in the track
- track.points               # list of all points from all segments
+ track.points               # list of all points from all the segments
  
- len(track)                 # number of segments in the track
- track[0]                   #
- track[::2]                 # shorcuts for
- track.contains(segment)    # track.segments
- track.append(segment)      #
- track.extend(segmengs)     #
- track.remove(segment)      #
-
- 
- track.to_xml()             #
- track.length_2d()          # same as for gpx
- track.get_bounds()         #
- track.get_time_bounds()    #
- track.get_points_no()      #
- track.clone()              #
- 
- track.get_duration()      # float, duration of track in seconds
- track.remove_empty()      # removes empty segments from the track
+#Methods:
+ len(track)                
+ track[0]                   
+ track[::2]                
+ track.contains(segment)    
+ track.append(segment)      
+ track.extend(segmengs) 
+ track.remove(segment)      
+ track.to_xml()   
+ track.clone()  
+          
+ track.get_points_no()      # total number of all points in the track
+ track.remove_empty()       # removes empty segments from the track
  
 ```
 ##### GPXTrackSegment
 
-```
+```python
+# Attributes
  seg.points               # list of points in the segment
 
- len(seg)                 # 
- seg[0]                   #
- seg[::2]                 # shortcuts for
- seg.contains(segment)    # seg.points
- seg.append(segment)      #
- seg.extend(segmengs)     #
- seg.remove(segment)      #
-
- 
- seg.to_xml()             #
- seg.length_2d()          # same as for gpx
- seg.get_bounds()         #
- seg.get_time_bounds()    #
- seg.get_points_no()      #
- seg.clone()              # 
- 
- seg.get_duration()       # float, duration of track in seconds
- seg.remove_empty()       # removes empty segments from the track
-
-```
+#Methods:
+ len(seg)                  
+ seg[0]                  
+ seg[::2]                 
+ seg.contains(segment)   
+ seg.append(segment)     
+ seg.extend(segmengs)     
+ seg.remove(segment)    
+  
+ seg.to_xml()             
+ seg.clone()               
+ ```
  ##### GPXTrackPoint
  ```
+#Attributes:
  point.latitude         
  point.longitude        
  point.time             
  
+#Methods:
  point.to_xml()         
-            
- point.distance_2d(other_point)          # distance in meters
- point.time_difference(other_point)      # time in seconds, or None, if one of the points doesn't have time attribute.
- point.speed_between(other_point)        # speed, i m/s, or None, if one of the points doesn't have time attribute.
 ```
 
