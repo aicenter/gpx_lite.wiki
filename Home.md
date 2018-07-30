@@ -25,7 +25,7 @@ gpx.tracks
 gpx.version                 
 gpx.creator                  
 
-# list methods, shortcuts for gpx.tracks
+# Methods:
 len(gpx))                    # = len(gpx.tracks)
 gpx[0]                       # = gpx.tracks[0]
 gpx[1:3]                     # = gpx.tracks[1:3]
