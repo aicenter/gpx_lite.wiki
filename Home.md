@@ -24,14 +24,6 @@ Ignored tags:
 ##### Seg: extensions
 ##### Trkpt: ele
 
-Gpx      | Trk    | Seg     | Trkpt
-------- | ------- | ------- | -------
-metadata | cmt   |extensions | ele
-extensions | desc  |   |
-      | src  |    |  |
-      | link  |   |  |
-      | type  |   |  |
-      | extensions | |
 
 
 
