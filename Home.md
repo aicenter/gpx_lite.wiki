@@ -1,15 +1,15 @@
 ### Data
 
 Parser reads following tags from xml data:
-```xml
- <gpx>                                              
-  version                                                
-  creator 
+```xml 
+<gpx>                                              
+ version                                                
+ creator 
 ``` 
-~metadata~   
-~extensions~                                          
-~wpt~                                               
-~rte~ 
+ ~metadata~   
+ ~extensions~                                          
+ ~wpt~                                               
+ ~rte~ 
 ```xml
  <trk>                                              
        <name> 
