@@ -4,7 +4,7 @@ List of [GPXTrackPoints](https://github.com/aicenter/gpx_lite/wiki/GPXTrackPoint
 ```python
  seg.points               # list of points
 ```
-#### Methods:
+### Methods:
 ```python
  len(seg)                  
  seg[0]                  
