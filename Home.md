@@ -106,7 +106,9 @@ gpx.write_to_file(handler)   # writes gpx to file
  point in seg
  seg.append(point)     
  seg.extend(points)     
- seg.remove(points)    
+ seg.remove(points)
+ 
+ seg.sort_by_time()     # chronologically sorts points in segment   
            
  seg.clone()               
  ```
