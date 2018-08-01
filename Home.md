@@ -1,7 +1,7 @@
-**<gpx**
+**gpx**
 version="1.1 "
-creator="xsd:string ">
-    <metadata></metadata> 
+creator="xsd:string "
+   /<metadata</metadata> 
     <wpt> </wpt> 
     <rte> </rte> 
     <trk> 
