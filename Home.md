@@ -1,4 +1,5 @@
-**gpx**
+```xml
+gpx
 version="1.1 "
 creator="xsd:string "
    metadata
@@ -29,6 +30,7 @@ creator="xsd:string "
 
 
 
+```
 ### Examples of usage
 
 ```python
