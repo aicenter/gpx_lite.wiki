@@ -1,29 +1,27 @@
 ##Parsed data 
- Parsed tags                                          | Ignored tags  
-:--------------------------------------------------:   |:---------------:
-  ```xml
- <gpx>                                                  |<gpx>   
-  version                                               | version    
-  creator                                               | creator     
-    <metadata>                                          |    <metadata>    
-    <wpt>                                               |    <wpt>   
-    <rte>                                               |    <rte>   
-    <trk>                                               |    <trk>   
-       <name>                                           |        <name>      
-       <cmt>                                            |        <cmt> 
-       <desc>                                           |        <desc> 
-       <src>                                            |        <src> 
-       <link>                                           |        <link> 
-       <number>                                         |        <number> 
-       <type>                                           |        <type> 
-       <extensions>                                     |        <extensions> 
-       <trkseg>                                         |        <trkseg> 
-           <trkpt>                                      |             <trkpt>  
-            lat=" "                                     |              lat=" "
-            lon=" "                                     |              lon=" "  
-                <ele>                                   |                   <ele>  
-                <time>                                  |                   <time> 
-           </trkpt>                                     |             </trkpt>   
+
+ <gpx>                                              
+  version                                                
+  creator                                                  
+    <metadata>                                         
+    <wpt>                                               
+    <rte>                                                
+    <trk>                                              
+       <name>                                               
+       <cmt>                                           
+       <desc>                                          
+       <src>                                           
+       <link>                                          
+       <number>                                       
+       <type>                                          
+       <extensions>                                    
+       <trkseg>                                       
+           <trkpt>                                      
+            lat=" "                                     
+            lon=" "                                     
+                <ele>                                  
+                <time>                                  
+           </trkpt>                                     
            <extensions>                                 |              <extensions>  
        </trkseg>                                        |        </trkseg> 
     </trk>                                              |    </trk> 
