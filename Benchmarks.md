@@ -6,7 +6,6 @@ Load time  for gpxpy (lxml and xml) and gpx-lite parse and iterparse methods.
 
  size, Mb   | gpxpy(lxml), sec | gpxpy (xml), sec | gpx-lite parse, sec | gpx-lite iterparse, sec
 -------| ------------ | ----------------- | -------------- | --------------------
-    | sec | sec | sec | sec
  10 | 12.9  |  5.53    |  0.49  | 0.77
   50 | 62.18  |  28.34   | 2.6  | 3.6
   100 | 123.57  |  55.75  | 5.15  | 7.41
