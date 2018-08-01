@@ -5,23 +5,10 @@ Parser reads following tags from xml data:
 <gpx>                                              
  version                                                
  creator 
-``` 
-  ~metadata~   
-  ~extensions~                                          
-  ~wpt~                                               
-  ~rte~  
-```xml
  <trk>                                              
        <name> 
        <number>  
-``` 
- ~type~  
- ~cmt~   
- ~desc~                                           
- ~src~                                           
- ~link~ 
-```xml 
-        <trkseg>                                       
+       <trkseg>                                       
            <trkpt>                                      
             lat=" "                                     
             lon=" "                                  
@@ -31,7 +18,8 @@ Parser reads following tags from xml data:
    </trk>               
 </gpx>                                                
 ```
-Ignored tags:   
+Ignored tags:  
+~metadata~  
 ~extensions~    
 ~ele~  
 ~type~  
@@ -39,7 +27,7 @@ Ignored tags:
 ~desc~                                           
 ~src~                                           
 ~link~    
-~metadata~                                         
+                                        
 ~wpt~                                               
 ~rte~   
 ### Examples of usage
