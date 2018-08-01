@@ -18,15 +18,16 @@ Parser reads following tags and attributes from xml data:
    </trk>               
 </gpx>                                                
 ```
-Ignored tags:   
-First Header | Second Header | Second Header | Second Header
------------- | ------------- | ------------- | -------------
- metadata    | cmt           | extensions    | ele
- extensions  | desc  | | 
-  | src | |
-  | link | |
-  | type | |
-  | extensions | |
+Ignored tags: 
+  
+First Header | Second Header | Second Header | Second Header 
+------------ | ------------- | ------------- | ------------- 
+ metadata    | cmt           | extensions    | ele 
+ extensions  | desc  | |  
+  | src | | 
+  | link | | 
+  | type | | 
+  | extensions | | 
 
 
 ##### Gpx: metadata,  extensions  
