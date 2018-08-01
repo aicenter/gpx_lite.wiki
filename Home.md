@@ -19,6 +19,7 @@ Parser reads following tags from xml data:
 </gpx>                                                
 ```
  Ignored tags:  
+```
   gpx | trk | trkseg | trkpt      
  --- | --- | --- | ---    
  ~metadata~ | ~cmt~   | ~extensions~   | ~ele~ 
@@ -29,7 +30,7 @@ Parser reads following tags from xml data:
   |  ~extensions~ | | 
 
 
-
+```
 ~ele~  
 ~cmt~   
 ~desc~                                           
