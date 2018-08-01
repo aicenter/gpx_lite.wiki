@@ -1,9 +1,10 @@
+List of [GPXTrackSegments](https://github.com/aicenter/gpx_lite/wiki/GPXTrackSegment)
 #### Attributes:
  ```python
  track.name                 
  track.number               
- track.segments             # list of segments (GPXTrackSegment)
- track.points               # list of all points (GPXTrackPoint) from all the segments
+ track.segments             # list of segments 
+ track.points               # list of all points  from all the segments
  ```
 ### Methods:
 ```python
