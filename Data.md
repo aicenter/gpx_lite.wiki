@@ -20,7 +20,7 @@ Parser reads [gpx](http://www.topografix.com/GPX/1/1/) data and extracts followi
 ```
 Rest of the taga is ignored, their attributes, values, and text.  
   
- GPX | Trk | Trkseg | Trkpt 
+ Gpx | Trk | Trkseg | Trkpt 
 ------------ | ------------- | ------------- | ------------- 
  ~metadata~    | ~cmt~           | ~extensions~    | ~ele~ 
  ~extensions~  | ~desc~  | |  
