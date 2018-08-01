@@ -1,7 +1,8 @@
-### Attributes
+List of [GPXTrackPoints](https://github.com/aicenter/gpx_lite/wiki/GPXTrackPoint)
 
+### Attributes
 ```python
- seg.points               # list of points [GPXTrackPoint](https://github.com/aicenter/gpx_lite/wiki/GPX) 
+ seg.points               # list of points
 ```
 #### Methods:
 ```python
