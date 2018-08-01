@@ -29,10 +29,11 @@
 ```
                 ~ele~                              
 ```xml
-            </trkpt>
-```                                    
-           ~extensions~                            
-```xml 
+</trkpt>
+```  
+                                         
+   ~extensions~                                  
+```xml
       </trkseg>
    </trk>
 ```  
