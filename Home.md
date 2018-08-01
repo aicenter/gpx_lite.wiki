@@ -21,7 +21,7 @@ Parser reads following tags from xml data:
 Ignored tags:   
 ##### Gpx: 
    ~metadata~,  ~extensions~   
-##### Trk:
+##### Trk: 
     ~cmt~,~desc~, ~src~, ~link~,  ~type~, ~extensions~ 
 ##### Seg:  
   ~extensions~ 
