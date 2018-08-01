@@ -30,7 +30,6 @@ Ignored tags:
   | ~extensions~ | | 
 
 
-
 ### Examples of usage
 
 ```python
