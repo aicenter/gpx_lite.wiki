@@ -4,7 +4,13 @@ Parser reads following tags from xml data:
 ```xml
  <gpx>                                              
   version                                                
-  creator
+  creator 
+``` 
+~metadata~   
+~extensions~                                          
+~wpt~                                               
+~rte~ 
+```xml
  <trk>                                              
        <name> 
        <number>  
