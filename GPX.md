@@ -1,7 +1,7 @@
 
 ### Attributes:
 ```python
-gpx.tracks               # list of tracks (GPXTrack)
+gpx.tracks               # list of tracks ([GPXTrack](https://github.com/aicenter/gpx_lite/wiki/GPXTrack))
 gpx.version                 
 gpx.creator                  
 ```
