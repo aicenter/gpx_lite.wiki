@@ -1,19 +1,19 @@
 ```xml
-gpx
-version="1.1 "
-creator="xsd:string "
-   metadata
-   wpt  
-   rte 
-   trk
-       name>  </name> 
-       cmt>   </cmt> 
-       desc>  </desc> 
-       src>   </src> 
-       link> linkType </link> 
-       number> xsd:nonNegativeInteger </number> 
-       type> xsd:string </type> 
-       extensions> extensionsType </extensions> 
+<gpx>
+version
+creator
+   <metadata>
+   <wpt>  
+   <rte> 
+   <trk>
+       <name>  </name> 
+       <cmt>   </cmt> 
+       <desc>  </desc> 
+       <src>   </src> 
+       <link> linkType </link> 
+       <number> xsd:nonNegativeInteger </number> 
+       <type> xsd:string </type> 
+       <extensions> extensionsType </extensions> 
        <trkseg> 
            <trkpt> 
             lat="latitudeType [1] ?"
