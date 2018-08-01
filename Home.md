@@ -1,6 +1,6 @@
 ### Data
 
-Parser reads following tags from xml data:
+Parser reads following tags and attributes from xml data:
 ```xml 
 <gpx>                                              
  version                                                
@@ -24,10 +24,14 @@ Ignored tags:
 ##### Seg: extensions
 ##### Trkpt: ele
 
-First Header | Second Header
------------- | -------------
-Content from cell 1 | Content from cell 2
-Content in the first column | Content in the second column
+Gpx      | Trk    | Seg     | Trkpt
+------- | ------- | ------- | -------
+metadata | cmt   |extensions | ele
+extensions | desc  |   |
+      | src  |    |  |
+      | link  |   |  |
+      | type  |   |  |
+      | extensions | |
 
 
 
