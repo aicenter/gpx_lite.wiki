@@ -4,30 +4,41 @@
   version                                                
   creator
 ```                                                  
-    ~<metadata>~                                         
-    ~<wpt>~                                               
-    ~<rte>~                                                
-```xml    <trk>                                              
-       <name> ```                                              
-       ~<cmt>~                                           
-       ~<desc> ~                                         
-      ~ <src>  ~                                         
-     ~  <link>  ~                                        
-```xml       <number>  ```                                       
-     ~  <type>    ~                                      
-      ~ <extensions>~                                    
-    ```xml   <trkseg>                                       
+    ~metadata~                                         
+    ~wpt~                                               
+    ~rte~                                                
+```xml
+    <trk>                                              
+       <name> 
+```                                              
+       ~cmt~                                           
+       ~desc~                                         
+       ~src~                                         
+       ~link~                                        
+```xml 
+      <number>  
+```                                       
+      ~type~                                      
+      ~extensions~                                    
+ ```xml
+      <trkseg>                                       
            <trkpt>                                      
             lat=" "                                     
             lon=" "                                  
-                <time>   ```
-                ~<ele>  ~                              
-         ```xml  </trkpt>```                                    
-          ~ <extensions>    ~                            
-      ```xml </trkseg>                                       
-    </trk>  ```                                           
-    ~<extensions>  ~                                  
-```xml</gpx>                                                
+                <time> 
+  ```
+                ~ele~                              
+         ```xml
+            </trkpt>
+```                                    
+           ~extensions~                            
+      ```xml 
+      </trkseg>
+   </trk>
+  ```                                           
+   ~extensions~                                  
+```xml
+</gpx>                                                
 ```
 
 
