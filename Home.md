@@ -20,7 +20,7 @@ Parser reads following tags and attributes from xml data:
 ```
 Ignored tags: 
   
-First Header | Second Header | Second Header | Second Header 
+ GPX | Trk | Trkseg | Trkpt 
 ------------ | ------------- | ------------- | ------------- 
  ~metadata~    | ~cmt~           | ~extensions~    | ~ele~ 
  ~extensions~  | ~desc~  | |  
