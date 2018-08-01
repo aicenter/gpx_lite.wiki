@@ -6,10 +6,10 @@ Parser reads following tags from xml data:
  version                                                
  creator 
 ``` 
- ~metadata~   
- ~extensions~                                          
- ~wpt~                                               
- ~rte~ 
+    ~metadata~   
+    ~extensions~                                          
+    ~wpt~                                               
+    ~rte~ 
 ```xml
  <trk>                                              
        <name> 
