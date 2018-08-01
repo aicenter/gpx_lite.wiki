@@ -1,11 +1,12 @@
-  
+
+### Attributes:
 ```python
-#Attributes:
 gpx.tracks             
 gpx.version                 
 gpx.creator                  
-
-# Methods:
+```
+### Methods:
+```python
 len(gpx))                    # = len(gpx.tracks)
 gpx[0]                       # = gpx.tracks[0]
 gpx[1:3]                     # = gpx.tracks[1:3]
