@@ -18,11 +18,11 @@ Parser reads following tags from xml data:
    </trk>               
 </gpx>                                                
 ```
- ### Ignored tags:   
- ~metadata~,  ~extensions~   
- ~cmt~, ~desc~, ~src~, ~link~, ~type~, ~extensions~  
- ~extensions~ 
- ~ele~  
+Ignored tags:   
+##### Gpx:    ~metadata~,  ~extensions~   
+##### Trk:    ~cmt~, ~desc~, ~src~, ~link~, ~type~, ~extensions~  
+##### Seg:    ~extensions~ 
+##### Trkpt:  ~ele~  
 
 
 
