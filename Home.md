@@ -1,32 +1,34 @@
 ##Parsed data 
-
+```xml
  <gpx>                                              
   version                                                
-  creator                                                  
-    <metadata>                                         
-    <wpt>                                               
-    <rte>                                                
-    <trk>                                              
-       <name>                                               
-       <cmt>                                           
-       <desc>                                          
-       <src>                                           
-       <link>                                          
-       <number>                                       
-       <type>                                          
-       <extensions>                                    
-       <trkseg>                                       
+  creator```                                                  
+    ~<metadata>~                                         
+    ~<wpt>~                                               
+    ~<rte>~                                                
+```xml    <trk>                                              
+       <name> ```                                              
+       ~<cmt>~                                           
+       ~<desc> ~                                         
+      ~ <src>  ~                                         
+     ~  <link>  ~                                        
+```xml       <number>  ```                                       
+     ~  <type>    ~                                      
+      ~ <extensions>~                                    
+    ```xml   <trkseg>                                       
            <trkpt>                                      
             lat=" "                                     
-            lon=" "                                     
-                <ele>                                  
-                <time>                                  
-           </trkpt>                                     
-           <extensions>                                
-       </trkseg>                                       
-    </trk>                                             
-    <extensions>                                    
-</gpx>                                                
+            lon=" "                                  
+                <time>   ```
+                ~<ele>  ~                              
+         ```xml  </trkpt>```                                    
+          ~ <extensions>    ~                            
+      ```xml </trkseg>                                       
+    </trk>  ```                                           
+    ~<extensions>  ~                                  
+```xml</gpx>                                                
+```
+
 
 ### Examples of usage
 
