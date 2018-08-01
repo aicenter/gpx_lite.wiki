@@ -1,35 +1,34 @@
 ##Parsed data 
-
-
-<gpx>
-
-version
-
-creator
-   <metadata>
-   <wpt>  
-   <rte> 
-   <trk>
-       <name>  </name> 
-       <cmt>   </cmt> 
-       <desc>  </desc> 
-       <src>   </src> 
-       <link> linkType </link> 
-       <number> xsd:nonNegativeInteger </number> 
-       <type> xsd:string </type> 
-       <extensions> extensionsType </extensions> 
-       <trkseg> 
-           <trkpt> 
-            lat=" "
-            lon=" "
-                <ele> xsd:decimal </ele> 
-                <time> xsd:dateTime </time> 
-           </trkpt> 
-           <extensions> extensionsType </extensions> 
-       </trkseg> 
-    </trk> 
-    <extensions> extensionsType </extensions> 
-</gpx>
+ Parsed tags                                          | Ignored tags  
+:--------------------------------------------------:   |:---------------:
+  ```xml
+ <gpx>                                                  |<gpx>   
+  version                                               | version    
+  creator                                               | creator     
+    <metadata>                                          |    <metadata>    
+    <wpt>                                               |    <wpt>   
+    <rte>                                               |    <rte>   
+    <trk>                                               |    <trk>   
+       <name>                                           |        <name>      
+       <cmt>                                            |        <cmt> 
+       <desc>                                           |        <desc> 
+       <src>                                            |        <src> 
+       <link>                                           |        <link> 
+       <number>                                         |        <number> 
+       <type>                                           |        <type> 
+       <extensions>                                     |        <extensions> 
+       <trkseg>                                         |        <trkseg> 
+           <trkpt>                                      |             <trkpt>  
+            lat=" "                                     |              lat=" "
+            lon=" "                                     |              lon=" "  
+                <ele>                                   |                   <ele>  
+                <time>                                  |                   <time> 
+           </trkpt>                                     |             </trkpt>   
+           <extensions>                                 |              <extensions>  
+       </trkseg>                                        |        </trkseg> 
+    </trk>                                              |    </trk> 
+    <extensions>                                        |    <extensions> 
+</gpx>                                                  |</gpx>
 
 ### Examples of usage
 
