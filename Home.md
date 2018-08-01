@@ -14,7 +14,14 @@ Parser reads following tags from xml data:
  <trk>                                              
        <name> 
        <number>  
-       <trkseg>                                       
+``` 
+ ~type~  
+ ~cmt~   
+ ~desc~                                           
+ ~src~                                           
+ ~link~ 
+```xml 
+        <trkseg>                                       
            <trkpt>                                      
             lat=" "                                     
             lon=" "                                  
