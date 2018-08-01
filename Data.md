@@ -1,6 +1,6 @@
 ### Data
 
-Parser reads following tags and attributes from xml data:
+Parser reads [gpx](http://www.topografix.com/GPX/1/1/) data and extracts following xml tags and attributes:
 ```xml 
 <gpx>                                              
  version                                                
