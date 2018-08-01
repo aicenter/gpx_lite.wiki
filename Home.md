@@ -1,49 +1,30 @@
-##Parsed data 
+###Data
+
+Parser reads following tags from xml data:
 ```xml
  <gpx>                                              
   version                                                
   creator
-```                                                 
-    ~metadata~                                         
-    ~wpt~                                               
-    ~rte~                                                
-```xml
-    <trk>                                              
+ <trk>                                              
        <name> 
-```                                              
-       ~cmt~                                           
-       ~desc~                                         
-       ~src~                                         
-       ~link~                                        
-```xml 
-      <number>  
-```                                       
-      ~type~                                      
-      ~extensions~                                    
- ```xml
-      <trkseg>                                       
+       <number>  
+       <trkseg>                                       
            <trkpt>                                      
             lat=" "                                     
             lon=" "                                  
                 <time> 
-```
-                ~ele~                              
-```xml
-</trkpt>
-```  
-                                         
-   ~extensions~                                  
-```xml
+           </trkpt>                                        
       </trkseg>
-   </trk>
-```  
-                                         
-   ~extensions~                                  
-```xml
+   </trk>               
 </gpx>                                                
 ```
-
-
+Ignored tags: ~extensions, ele,type        ~cmt~                                           
+       ~desc~                                         
+       ~src~                                         
+       ~link~    
+    ~metadata~                                         
+    ~wpt~                                               
+    ~rte~   
 ### Examples of usage
 
 ```python
