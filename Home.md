@@ -1,7 +1,5 @@
 
-### Examples of usage
-
-
+### Basic usage
 ```python
 import gpx_parser as parser
 
