@@ -22,11 +22,11 @@
                 <ele>                                  
                 <time>                                  
            </trkpt>                                     
-           <extensions>                                 |              <extensions>  
-       </trkseg>                                        |        </trkseg> 
-    </trk>                                              |    </trk> 
-    <extensions>                                        |    <extensions> 
-</gpx>                                                  |</gpx>
+           <extensions>                                
+       </trkseg>                                       
+    </trk>                                             
+    <extensions>                                    
+</gpx>                                                
 
 ### Examples of usage
 
