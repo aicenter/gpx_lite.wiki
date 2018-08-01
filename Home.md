@@ -29,9 +29,10 @@ Ignored tags:
 ~desc~                                           
 ~src~                                           
 ~link~    
-                                        
 ~wpt~                                               
 ~rte~   
+
+
 ### Examples of usage
 
 ```python
