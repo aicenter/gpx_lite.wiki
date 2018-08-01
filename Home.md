@@ -26,16 +26,16 @@
             lat=" "                                     
             lon=" "                                  
                 <time> 
-  ```
+```
                 ~ele~                              
-         ```xml
+```xml
             </trkpt>
 ```                                    
            ~extensions~                            
-      ```xml 
+```xml 
       </trkseg>
    </trk>
-  ```                                           
+```                                           
    ~extensions~                                  
 ```xml
 </gpx>                                                
