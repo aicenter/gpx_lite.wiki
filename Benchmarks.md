@@ -12,7 +12,7 @@ Load time (in seconds) for gpxpy (lxml and xml.etree) and gpx-lite parse and ite
   200 Mb| 249.16 | 113.03   | 10.59 | 14.62
   300 Mb| 359.34  | 163.79   | 16.31  | 20.96  
   1.3 Gb |  n/a | n/a | n/a  | 87.84
-  3.2 Gb | n/a | n/a | n/a |
+  3.2 Gb | n/a | n/a | n/a | 235.49
 
 
 
