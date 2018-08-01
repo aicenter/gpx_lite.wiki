@@ -61,13 +61,14 @@ gpx.creator
 len(gpx))                    # = len(gpx.tracks)
 gpx[0]                       # = gpx.tracks[0]
 gpx[1:3]                     # = gpx.tracks[1:3]
-gpx.contains(track)          # = gpx.tracks.contains(track)
+track in gpx                 # = track in gpx.tracks
+
 gpx.append(track)            # = gpx.tracks.append(track)
 gpx.extend(tracks)           # = gpx.tracks.extend(tracks)
 gpx.remove(track)            # = gpx.tracks.remove(tracks)
 
 gpx.clone()                  # deepcopy of the object
-gpx.to_xml()                 # gpx as xml string
+gpx.write_to_file(handler)   # writes gpx to file
 
 ```
 ##### GPXTrack
@@ -82,14 +83,13 @@ gpx.to_xml()                 # gpx as xml string
  len(track)                
  track[0]                   
  track[::2]                
- track.contains(segment)    
+ segment in track
+    
  track.append(segment)      
  track.extend(segmengs) 
  track.remove(segment)      
- track.to_xml()   
  track.clone()  
           
- track.get_points_no()      # total number of all points in the track
  track.remove_empty()       # removes empty segments from the track
  
 ```
@@ -103,22 +103,23 @@ gpx.to_xml()                 # gpx as xml string
  len(seg)                  
  seg[0]                  
  seg[::2]                 
- seg.contains(segment)   
- seg.append(segment)     
- seg.extend(segmengs)     
- seg.remove(segment)    
-  
- seg.to_xml()             
+ point in seg
+ seg.append(point)     
+ seg.extend(points)     
+ seg.remove(points)    
+           
  seg.clone()               
  ```
  ##### GPXTrackPoint
- ```
+ ```python
 #Attributes:
  point.latitude         
  point.longitude        
- point.time             
- 
+ point.time            
+
 #Methods:
- point.to_xml()         
-```
+ point1 == point2         # if latitude, longitude, and time are equal 
+ ```
+  
+
 
