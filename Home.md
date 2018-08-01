@@ -1,7 +1,7 @@
 ##Parsed data 
 
-```xml
-**<gpx>**
+
+<gpx>
 version
 creator
    <metadata>
@@ -28,11 +28,10 @@ creator
 
     </trk> 
     <extensions> extensionsType </extensions> 
-**</gpx>**
+</gpx>
 
 
 
-```
 ### Examples of usage
 
 ```python
