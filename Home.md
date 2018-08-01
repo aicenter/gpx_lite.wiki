@@ -19,16 +19,16 @@ Parser reads following tags from xml data:
 </gpx>                                                
 ```
 Ignored tags:
- ~extensions~
- ~ele~
- ~type~
- ~cmt~ 
- ~desc~                                         
- ~src~                                         
- ~link~    
- ~metadata~                                         
- ~wpt~                                               
- ~rte~   
+~extensions~
+~ele~
+~type~
+~cmt~ 
+~desc~                                         
+~src~                                         
+~link~    
+~metadata~                                         
+~wpt~                                               
+~rte~   
 ### Examples of usage
 
 ```python
