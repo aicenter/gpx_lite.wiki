@@ -1,3 +1,34 @@
+**<gpx**
+version="1.1 "
+creator="xsd:string ">
+    <metadata></metadata> 
+    <wpt> </wpt> 
+    <rte> </rte> 
+    <trk> 
+       <name>  </name> 
+       <cmt>   </cmt> 
+       <desc>  </desc> 
+       <src>   </src> 
+       <link> linkType </link> 
+       <number> xsd:nonNegativeInteger </number> 
+       <type> xsd:string </type> 
+       <extensions> extensionsType </extensions> 
+       <trkseg> 
+           <trkpt> 
+            lat="latitudeType [1] ?"
+            lon="longitudeType [1] ?">
+                <ele> xsd:decimal </ele> [0..1] ?
+                <time> xsd:dateTime </time> [0..1] ?
+           </trkpt> 
+           <extensions> extensionsType </extensions> 
+       </trkseg> 
+
+    </trk> 
+    <extensions> extensionsType </extensions> 
+**</gpx>**
+
+
+
 ### Examples of usage
 
 ```python
