@@ -29,6 +29,37 @@ Ignored tags:
   | ~type~ | | 
   | ~extensions~ | | 
 
+### Benchmark
+Load time for gpxpy with lxml and xml.etree and gpx-lite
+
+ size  | gpxpy + lxml | gpxpy + xml.etree | gpx-lite parse | gpx-lite iterparse 
+-------| ------------ | ----------------- | -------------- | --------------------
+  10.49  | 12.9      |  5.53           |  0.49        | 0.77
+  52.44  | 62.18     |  28.34          | 2.6          | 3.6
+  104.86 | 123.57    |  55.75          | 5.15         | 7.41
+  209.72 | 249.16    | 113.03          | 10.59        | 14.62
+  304.09 | 359.34    | 163.79          | 16.31        | 20.96
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ### Examples of usage
 
@@ -120,7 +151,7 @@ gpx.write_to_file(handler)   # writes gpx to file
  point.time            
 
 #Methods:
- point1 == point2         # if latitude, longitude, and time are equal 
+ point1 == point2         # True, if latitude, longitude, and time are equal 
  ```
   
 
