@@ -1,8 +1,9 @@
+Root element of gpx schema; list of [GPXTracks](https://github.com/aicenter/gpx_lite/wiki/GPXTrack).
 
 ### Attributes:
 ```python
-gpx.tracks  ```             #list of tracks   [GPXTrack](https://github.com/aicenter/gpx_lite/wiki/GPXTrack)
-```python gpx.version                 
+gpx.tracks                    #list of tracks   
+gpx.version        
 gpx.creator                  
 ```
 ### Methods:
