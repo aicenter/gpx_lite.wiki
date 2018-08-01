@@ -19,8 +19,8 @@ Parser reads following tags from xml data:
 </gpx>                                                
 ```
 Ignored tags:  
-| gpx            | trk           | trkseg         | trkpt    |
-| :------------- |:-------------:| :-------------:|:--------:|
+ gpx         | trk        | trkseg         | trkpt      
+ ----------: | :--------: | :------------: | :--------: 
 ~metadata~  
 ~extensions~    
 ~ele~  
@@ -31,11 +31,8 @@ Ignored tags:
 ~link~    
 ~wpt~                                               
 ~rte~   
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+
+
 
 ### Examples of usage
 
