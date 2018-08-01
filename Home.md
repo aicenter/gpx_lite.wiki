@@ -35,7 +35,8 @@
 ```xml 
       </trkseg>
    </trk>
-```                                           
+```  
+                                         
    ~extensions~                                  
 ```xml
 </gpx>                                                
