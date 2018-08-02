@@ -1,6 +1,5 @@
 ### Benchmark
 
-
 Load time  for gpxpy (lxml and xml) and gpx-lite parse and iterparse methods.
 
 
