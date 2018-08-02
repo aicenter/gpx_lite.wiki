@@ -1,6 +1,7 @@
 ### Benchmark
 
-Load time  for gpxpy (lxml and xml) and gpx-lite parse and iterparse methods.
+gpxpy is a universal Python tool able to extract data from all tags according to gpx scheme. As a drawback it creates a lot of objects, is relatively slow, and can't parse large files.
+The main difference of gpx-lite is that it has a much smaller set of objects, and uses incremental methods for reading and writing data. 
 
 
  size, Mb   | gpxpy(lxml), sec | gpxpy (xml), sec | gpx-lite parse, sec | gpx-lite iterparse, sec
@@ -12,8 +13,7 @@ Load time  for gpxpy (lxml and xml) and gpx-lite parse and iterparse methods.
   300 | 359.34  | 163.79   | 16.31  | 20.96  
   1300  |  n/a | n/a | n/a  | 87.84
   3200 | n/a | n/a | n/a | 235.49
-
-
+##### Load time  for gpxpy (lxml and xml) and gpx-lite parse and iterparse methods.
 
 
 
